@@ -2910,4 +2910,5 @@
         <item quantity="one">Last week only had %1$d day of data, so week-over-week changes are rough, not a trend.</item>
         <item quantity="other">Last week only had %1$d days of data, so week-over-week changes are rough, not a trend.</item>
     </plurals>
+    <string name="sleep_debt_from_whoop">From WHOOP</string>
 </resources>

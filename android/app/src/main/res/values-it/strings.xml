@@ -2849,4 +2849,5 @@
         <item quantity="one">La settimana scorsa aveva solo %1$d giorno di dati, quindi le variazioni settimanali sono approssimative, non una tendenza.</item>
         <item quantity="other">La settimana scorsa aveva solo %1$d giorni di dati, quindi le variazioni settimanali sono approssimative, non una tendenza.</item>
     </plurals>
+    <string name="sleep_debt_from_whoop">Da WHOOP</string>
 </resources>

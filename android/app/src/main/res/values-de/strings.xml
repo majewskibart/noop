@@ -2894,4 +2894,5 @@
         <item quantity="one">Letzte Woche gab es nur %1$d Tag mit Daten, daher sind die Änderungen zur Vorwoche grob und kein Trend.</item>
         <item quantity="other">Letzte Woche gab es nur %1$d Tage mit Daten, daher sind die Änderungen zur Vorwoche grob und kein Trend.</item>
     </plurals>
+    <string name="sleep_debt_from_whoop">Von WHOOP</string>
 </resources>

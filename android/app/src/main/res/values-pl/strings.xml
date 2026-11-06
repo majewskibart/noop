@@ -2901,4 +2901,5 @@
         <item quantity="many">W zeszłym tygodniu było tylko %1$d dni danych, więc zmiany tydzień do tygodnia są przybliżone, a nie trendem.</item>
         <item quantity="other">W zeszłym tygodniu było tylko %1$d dni danych, więc zmiany tydzień do tygodnia są przybliżone, a nie trendem.</item>
     </plurals>
+    <string name="sleep_debt_from_whoop">Z WHOOP</string>
 </resources>

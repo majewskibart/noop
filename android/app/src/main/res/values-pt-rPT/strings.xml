@@ -2873,4 +2873,5 @@
         <item quantity="one">A semana passada só teve %1$d dia de dados, por isso as variações face à semana anterior são aproximadas, não uma tendência.</item>
         <item quantity="other">A semana passada só teve %1$d dias de dados, por isso as variações face à semana anterior são aproximadas, não uma tendência.</item>
     </plurals>
+    <string name="sleep_debt_from_whoop">Do WHOOP</string>
 </resources>
