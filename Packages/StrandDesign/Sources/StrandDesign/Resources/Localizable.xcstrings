@@ -3565,7 +3565,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Najedź kursorem na komórkę: pierścień + data, wynik i podpowiedź dotycząca stanu odzyskiwania."
+            "value": "Najedź na komórkę: pierścień, data, wynik i podpowiedź stanu regeneracji."
           }
         },
         "ru": {
@@ -3649,7 +3649,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Najedź kursorem na pierścień, aby odzyskać + podpowiedź ze słowem stanu."
+            "value": "Najedź na pierścień, aby zobaczyć wynik i stan regeneracji."
           }
         },
         "ru": {
@@ -4091,7 +4091,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "GRADIDENT ODZYSKU"
+            "value": "GRADIENT REGENERACJI"
           }
         },
         "ru": {
