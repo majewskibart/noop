@@ -9,6 +9,8 @@ name: Testing build (fork)
 
 on:
   workflow_dispatch:
+  push:
+    branches: [macos-intel-build]
 
 permissions:
   contents: write
@@ -141,8 +143,8 @@ jobs:
 
   macos:
     needs: meta
-    runs-on: macos-15
-    timeout-minutes: 40
+    runs-on: macos-15-intel
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
       - name: Install XcodeGen
